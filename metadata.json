@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris: Unicorn Odyssey",
+  "description": "A 3D fantasy unicorn adventure game with 18 mythic unicorns, 5 dynamic realms, dragon boss encounters, procedural 5-genre music per page, and an AI voice companion.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
